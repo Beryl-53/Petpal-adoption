@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airbnb Mini Experience</title>
+  <!-- Assignment: Bringing Web Pages to Life with CSS & JavaScript -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Part 1: CSS3 Transitions and Animations for Dynamic Styling Effects -->
+  <!-- Animated background shapes -->
+  <div class="bg-shapes">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+  </div>
+  <div class="header">PetPal Adoption</div>
+  <div class="sub-header">Find your new best friend <span class="emoji">🐾</span></div>
+  <div class="card-group">
+    <div class="card" id="card1">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Dog" class="card-img">
+          <h2>Bella the Beagle</h2>
+          <p id="price">Adoption Fee: 120 Shillings</p>
+          <button class="btn" id="bookBtn">Adopt Now</button>
+        </div>
+        <div class="card-back">
+          <span>🐶 Friendly · Loves walks · Vaccinated</span>
+        </div>
+      </div>
+    </div>
+    <div class="card" id="card2">
+      <div class="card-inner">
+        <div class="card-front">
+          <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Cat" class="card-img" style="filter:hue-rotate(120deg);">
+          <h2>Milo the Tabby</h2>
+          <p id="price2">Adoption Fee: 180 Shillings</p>
+          <button class="btn" id="bookBtn2">Adopt Now</button>
+        </div>
+        <div class="card-back">
+          <span>🐱 Playful · Litter trained · Microchipped</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Animated floating pet icons -->
+  <div class="floating-icons">
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" class="float-icon" style="left:20%; animation-delay:0s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" class="float-icon" style="left:60%; animation-delay:1s; filter:hue-rotate(120deg);">
+  </div>
+
+  <!-- Part 3: Modal and Loading Animation -->
+  <div class="modal">
+    <div class="modal-content">
+  <h3>Processing Adoption Payment in Shillings...</h3>
+      <div class="spinner"></div>
+  <div class="success-message" style="display:none; color:#008489; font-weight:bold; font-size:1.2rem; margin-top:1rem;">Success! Your pet is adopted 🐾<br>Payment received in Shillings.</div>
+      <button class="btn" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <span class="footer-emoji">🐾</span> © 2025 PetPal Adoption | Made with <span style="color:#ff5a5f;">♥</span> for your new best friend <span class="footer-emoji">🐶</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
